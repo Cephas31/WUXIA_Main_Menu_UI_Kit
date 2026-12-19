@@ -1,0 +1,121 @@
+[
+  {
+    "path": "assets/avatars/crater-avatar.svg",
+    "bytes": 668,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/backgrounds/main-menu.png",
+    "bytes": 2792565,
+    "width": 1672,
+    "height": 941,
+    "alpha": false
+  },
+  {
+    "path": "assets/branding/wuxia-combat-logo.png",
+    "bytes": 1199309,
+    "width": 1895,
+    "height": 830,
+    "alpha": true
+  },
+  {
+    "path": "assets/characters/crater.png",
+    "bytes": 676209,
+    "width": 1226,
+    "height": 1283,
+    "alpha": true
+  },
+  {
+    "path": "assets/characters/tiger.png",
+    "bytes": 644556,
+    "width": 1226,
+    "height": 1283,
+    "alpha": true
+  },
+  {
+    "path": "assets/icons/avatar.svg",
+    "bytes": 668,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/bell.svg",
+    "bytes": 421,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/chevron.svg",
+    "bytes": 402,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/close.svg",
+    "bytes": 368,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/coin.svg",
+    "bytes": 801,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/exit.svg",
+    "bytes": 579,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/gear.svg",
+    "bytes": 588,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/gem.svg",
+    "bytes": 645,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/gift.svg",
+    "bytes": 506,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/modes.svg",
+    "bytes": 615,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/plus.svg",
+    "bytes": 430,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/start.svg",
+    "bytes": 1133,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/icons/trophy.svg",
+    "bytes": 585,
+    "format": "SVG",
+    "vector": true
+  },
+  {
+    "path": "assets/textures/ink-brush.png",
+    "bytes": 355181,
+    "width": 2172,
+    "height": 724,
+    "alpha": true
+  }
+]
