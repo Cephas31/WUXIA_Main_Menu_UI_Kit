@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="116" viewBox="0 0 560 116"><title>Disabled menu frame</title><defs>
+      <linearGradient id="fmetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#81756b"/><stop offset=".27" stop-color="#57493d"/><stop offset=".64" stop-color="#786c5d"/><stop offset="1" stop-color="#57493d"/></linearGradient>
+      <linearGradient id="fbase" x1="0" y1=".9" x2="1" y2="0"><stop stop-color="#101318"/><stop offset=".68" stop-color="#2c3033"/><stop offset="1" stop-color="#57493d" stop-opacity=".6"/></linearGradient>
+      <radialGradient id="fsheen" cx=".91" cy=".1" r=".9"><stop stop-color="#786c5d" stop-opacity=".12"/><stop offset=".5" stop-color="#2c3033" stop-opacity=".08"/><stop offset="1" stop-color="#101318" stop-opacity="0"/></radialGradient>
+      <linearGradient id="ftop"><stop stop-color="#81756b" stop-opacity=".1"/><stop offset=".28" stop-color="#81756b" stop-opacity=".9"/><stop offset=".7" stop-color="#786c5d" stop-opacity=".8"/><stop offset="1" stop-color="#81756b" stop-opacity="0"/></linearGradient>
+      <filter id="fglow" x="-.15" y="-.4" width="1.3" height="1.8"><feGaussianBlur stdDeviation="2.5"/></filter>
+      <clipPath id="fcut"><polygon points="46,15 529,15 542,28 512,101 29,101 18,89"/></clipPath>
+      </defs>
+    <polygon points="46,15 529,15 542,28 512,101 29,101 18,89" fill="#06080d" stroke="#371f0c" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="46,15 529,15 542,28 512,101 29,101 18,89" fill="url(#fbase)" stroke="url(#fmetal)" stroke-width="2.6" stroke-linejoin="round"/>
+    <polygon points="46,15 529,15 542,28 512,101 29,101 18,89" fill="url(#fsheen)"/>
+    <polygon points="48,20 526,20 536,29 508,96 31,96 24,87" fill="none" stroke="#786c5d" opacity="0.36" stroke-width="1"/>
+    
+      <path d="M56 21H82L73 27H52 M498 21H527L535 29 M25 87L35 96H65 M471 96H507L513 91" fill="none" stroke="#81756b" stroke-width="1.2" opacity=".74"/>
+      <path d="M70 23H507" fill="none" stroke="url(#ftop)" stroke-width="1.6"/>
+      <path d="M37 95H499" fill="none" stroke="#57493d" stroke-width=".8" opacity=".65"/></svg>

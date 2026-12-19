@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="116" viewBox="0 0 560 116"><title>Exit Game plate, icon included, editable text area</title><defs>
+      <linearGradient id="b4metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8c77a"/><stop offset=".27" stop-color="#8e602b"/><stop offset=".64" stop-color="#d8a958"/><stop offset="1" stop-color="#8e602b"/></linearGradient>
+      <linearGradient id="b4base" x1="0" y1=".9" x2="1" y2="0"><stop stop-color="#0d121b"/><stop offset=".68" stop-color="#27313b"/><stop offset="1" stop-color="#8e602b" stop-opacity=".6"/></linearGradient>
+      <radialGradient id="b4sheen" cx=".91" cy=".1" r=".9"><stop stop-color="#d8a958" stop-opacity=".12"/><stop offset=".5" stop-color="#27313b" stop-opacity=".08"/><stop offset="1" stop-color="#0d121b" stop-opacity="0"/></radialGradient>
+      <linearGradient id="b4top"><stop stop-color="#e8c77a" stop-opacity=".1"/><stop offset=".28" stop-color="#e8c77a" stop-opacity=".9"/><stop offset=".7" stop-color="#d8a958" stop-opacity=".8"/><stop offset="1" stop-color="#e8c77a" stop-opacity="0"/></linearGradient>
+      <filter id="b4glow" x="-.15" y="-.4" width="1.3" height="1.8"><feGaussianBlur stdDeviation="2.5"/></filter>
+      <clipPath id="b4cut"><polygon points="46,15 529,15 542,28 512,101 29,101 18,89"/></clipPath>
+      </defs>
+    <polygon points="46,15 529,15 542,28 512,101 29,101 18,89" fill="#06080d" stroke="#371f0c" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="46,15 529,15 542,28 512,101 29,101 18,89" fill="url(#b4base)" stroke="url(#b4metal)" stroke-width="2.6" stroke-linejoin="round"/>
+    <polygon points="46,15 529,15 542,28 512,101 29,101 18,89" fill="url(#b4sheen)"/>
+    <polygon points="48,20 526,20 536,29 508,96 31,96 24,87" fill="none" stroke="#d8a958" opacity="0.36" stroke-width="1"/>
+    
+      <path d="M56 21H82L73 27H52 M498 21H527L535 29 M25 87L35 96H65 M471 96H507L513 91" fill="none" stroke="#e8c77a" stroke-width="1.2" opacity=".74"/>
+      <path d="M70 23H507" fill="none" stroke="url(#b4top)" stroke-width="1.6"/>
+      <path d="M37 95H499" fill="none" stroke="#8e602b" stroke-width=".8" opacity=".65"/><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" x="52" y="28.0" width="60" height="60"><defs><linearGradient id="ic4g" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fff1b8"/><stop offset=".46" stop-color="#f5cb80"/><stop offset="1" stop-color="#ba7727"/></linearGradient></defs><path d="M4 3h15v26H4z" fill="url(#ic4g)"/><path d="M7 5h9v22H7z" fill="#4b3417"/><path d="M8 6l10-3v25L8 26Z" fill="#eabf70"/><circle cx="15" cy="16" r="1.3" fill="#35270c"/><path d="M19 12h8m-3-4 5 4-5 4" fill="none" stroke="#f7d991" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" x="488" y="43.5" width="29" height="29"><defs><linearGradient id="arr4g" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fff1b8"/><stop offset=".46" stop-color="#f5cb80"/><stop offset="1" stop-color="#ba7727"/></linearGradient></defs><path d="m12 5 10 11-10 11" stroke="#f6c56c" stroke-width="3" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg></svg>

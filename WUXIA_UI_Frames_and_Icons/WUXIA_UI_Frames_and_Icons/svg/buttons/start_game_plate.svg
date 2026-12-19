@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="158" viewBox="0 0 600 158"><title>Start Game plate, icon included, editable text area</title><defs>
+      <linearGradient id="b0metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9ce"/><stop offset=".27" stop-color="#f79828"/><stop offset=".64" stop-color="#ffca69"/><stop offset="1" stop-color="#f79828"/></linearGradient>
+      <linearGradient id="b0base" x1="0" y1=".9" x2="1" y2="0"><stop stop-color="#241207"/><stop offset=".68" stop-color="#b95215"/><stop offset="1" stop-color="#f79828" stop-opacity=".6"/></linearGradient>
+      <radialGradient id="b0sheen" cx=".91" cy=".1" r=".9"><stop stop-color="#ffca69" stop-opacity="0.38"/><stop offset=".5" stop-color="#b95215" stop-opacity=".08"/><stop offset="1" stop-color="#241207" stop-opacity="0"/></radialGradient>
+      <linearGradient id="b0top"><stop stop-color="#fff9ce" stop-opacity=".1"/><stop offset=".28" stop-color="#fff9ce" stop-opacity=".9"/><stop offset=".7" stop-color="#ffca69" stop-opacity=".8"/><stop offset="1" stop-color="#fff9ce" stop-opacity="0"/></linearGradient>
+      <filter id="b0glow" x="-.15" y="-.4" width="1.3" height="1.8"><feGaussianBlur stdDeviation="5"/></filter>
+      <clipPath id="b0cut"><polygon points="46,15 569,15 582,28 552,143 29,143 18,131"/></clipPath>
+      </defs><polygon points="46,15 569,15 582,28 552,143 29,143 18,131" fill="none" stroke="#ffb139" stroke-width="9" opacity=".75" filter="url(#b0glow)"/><polygon points="46,15 569,15 582,28 552,143 29,143 18,131" fill="none" stroke="#ffe495" stroke-width="3" opacity=".65" filter="url(#b0glow)"/>
+    <polygon points="46,15 569,15 582,28 552,143 29,143 18,131" fill="#06080d" stroke="#371f0c" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="46,15 569,15 582,28 552,143 29,143 18,131" fill="url(#b0base)" stroke="url(#b0metal)" stroke-width="3.6" stroke-linejoin="round"/>
+    <polygon points="46,15 569,15 582,28 552,143 29,143 18,131" fill="url(#b0sheen)"/>
+    <polygon points="48,20 566,20 576,29 548,138 31,138 24,129" fill="none" stroke="#ffca69" opacity="0.55" stroke-width="1"/>
+    
+      <path d="M56 21H82L73 27H52 M538 21H567L575 29 M25 129L35 138H65 M511 138H547L553 133" fill="none" stroke="#fff9ce" stroke-width="1.2" opacity=".74"/>
+      <path d="M70 23H547" fill="none" stroke="url(#b0top)" stroke-width="1.6"/>
+      <path d="M37 137H539" fill="none" stroke="#f79828" stroke-width=".8" opacity=".65"/><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" x="52" y="39.0" width="80" height="80">
+<defs><linearGradient id="ic0g" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#fff8db"/><stop offset=".48" stop-color="#ffdb8f"/><stop offset="1" stop-color="#d18f35"/></linearGradient></defs>
+<g transform="rotate(-37 24 24)"><path fill="#8e4c18" d="M19 18h10v24H19z"/><path fill="url(#ic0g)" stroke="#43230c" stroke-width="1" d="M16 8q-1-4 3-5 3-.5 4 2 1-3 4-3 3 0 4 3 3-1.7 5 1 3.3 0 3.3 4v8l-4 7H19l-5-6v-6q0-4 3-4l5 3-2 5h-2z"/><path d="M20 25h15v10H20z" fill="url(#ic0g)" stroke="#633711"/><path d="M23 5v7m7-7v8m6-6v8M20 31h15" stroke="#9a5c27" stroke-width="1.3" fill="none" stroke-linecap="round"/></g>
+<g transform="translate(48 0) scale(-1 1) rotate(-37 24 24)"><path fill="#a7612a" d="M19 18h10v24H19z"/><path fill="url(#ic0g)" stroke="#43230c" stroke-width="1" d="M16 8q-1-4 3-5 3-.5 4 2 1-3 4-3 3 0 4 3 3-1.7 5 1 3.3 0 3.3 4v8l-4 7H19l-5-6v-6q0-4 3-4l5 3-2 5h-2z"/><path d="M20 25h15v10H20z" fill="url(#ic0g)" stroke="#633711"/><path d="M23 5v7m7-7v8m6-6v8M20 31h15" stroke="#9a5c27" stroke-width="1.3" fill="none" stroke-linecap="round"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" x="528" y="61.0" width="36" height="36"><defs><linearGradient id="arr0g" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#fff1b8"/><stop offset=".46" stop-color="#f5cb80"/><stop offset="1" stop-color="#ba7727"/></linearGradient></defs><path d="m12 5 10 11-10 11" stroke="#f6c56c" stroke-width="3" fill="none" stroke-linecap="square" stroke-linejoin="miter"/></svg></svg>

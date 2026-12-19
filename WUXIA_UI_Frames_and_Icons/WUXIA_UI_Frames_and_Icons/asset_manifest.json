@@ -1,0 +1,332 @@
+[
+  {
+    "category": "frames",
+    "name": "avatar_ring",
+    "svg": "svg/frames/avatar_ring.svg",
+    "svg_viewbox": "0 0 134 134",
+    "png": "png/frames/avatar_ring.png",
+    "png_width": 268,
+    "png_height": 268,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "currency_counter_frame",
+    "svg": "svg/frames/currency_counter_frame.svg",
+    "svg_viewbox": "0 0 320 76",
+    "png": "png/frames/currency_counter_frame.png",
+    "png_width": 640,
+    "png_height": 152,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "hud_icon_frame",
+    "svg": "svg/frames/hud_icon_frame.svg",
+    "svg_viewbox": "0 0 104 104",
+    "png": "png/frames/hud_icon_frame.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "menu_frame_disabled",
+    "svg": "svg/frames/menu_frame_disabled.svg",
+    "svg_viewbox": "0 0 560 116",
+    "png": "png/frames/menu_frame_disabled.png",
+    "png_width": 1120,
+    "png_height": 232,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "menu_frame_hover",
+    "svg": "svg/frames/menu_frame_hover.svg",
+    "svg_viewbox": "0 0 560 116",
+    "png": "png/frames/menu_frame_hover.png",
+    "png_width": 1120,
+    "png_height": 232,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "menu_frame_normal",
+    "svg": "svg/frames/menu_frame_normal.svg",
+    "svg_viewbox": "0 0 560 116",
+    "png": "png/frames/menu_frame_normal.png",
+    "png_width": 1120,
+    "png_height": 232,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "menu_frame_pressed",
+    "svg": "svg/frames/menu_frame_pressed.svg",
+    "svg_viewbox": "0 0 560 116",
+    "png": "png/frames/menu_frame_pressed.png",
+    "png_width": 1120,
+    "png_height": 232,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "player_profile_frame",
+    "svg": "svg/frames/player_profile_frame.svg",
+    "svg_viewbox": "0 0 420 104",
+    "png": "png/frames/player_profile_frame.png",
+    "png_width": 840,
+    "png_height": 208,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "start_game_frame",
+    "svg": "svg/frames/start_game_frame.svg",
+    "svg_viewbox": "0 0 600 158",
+    "png": "png/frames/start_game_frame.png",
+    "png_width": 1200,
+    "png_height": 316,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "version_badge_frame",
+    "svg": "svg/frames/version_badge_frame.svg",
+    "svg_viewbox": "0 0 256 94",
+    "png": "png/frames/version_badge_frame.png",
+    "png_width": 512,
+    "png_height": 188,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "xp_fill",
+    "svg": "svg/frames/xp_fill.svg",
+    "svg_viewbox": "0 0 280 28",
+    "png": "png/frames/xp_fill.png",
+    "png_width": 560,
+    "png_height": 56,
+    "transparent": true
+  },
+  {
+    "category": "frames",
+    "name": "xp_track",
+    "svg": "svg/frames/xp_track.svg",
+    "svg_viewbox": "0 0 280 28",
+    "png": "png/frames/xp_track.png",
+    "png_width": 560,
+    "png_height": 56,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "avatar",
+    "svg": "svg/icons/avatar.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/avatar.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "bell",
+    "svg": "svg/icons/bell.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/bell.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "chevron",
+    "svg": "svg/icons/chevron.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/chevron.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "close",
+    "svg": "svg/icons/close.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/close.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "coin",
+    "svg": "svg/icons/coin.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/coin.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "exit",
+    "svg": "svg/icons/exit.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/exit.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "gear",
+    "svg": "svg/icons/gear.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/gear.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "gem",
+    "svg": "svg/icons/gem.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/gem.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "gift",
+    "svg": "svg/icons/gift.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/gift.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "modes",
+    "svg": "svg/icons/modes.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/modes.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "plus",
+    "svg": "svg/icons/plus.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/plus.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "start",
+    "svg": "svg/icons/start.svg",
+    "svg_viewbox": "0 0 48 48",
+    "png": "png/icons/start.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "icons",
+    "name": "trophy",
+    "svg": "svg/icons/trophy.svg",
+    "svg_viewbox": "0 0 32 32",
+    "png": "png/icons/trophy.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "buttons",
+    "name": "achievements_plate",
+    "svg": "svg/buttons/achievements_plate.svg",
+    "svg_viewbox": "0 0 560 116",
+    "png": "png/buttons/achievements_plate.png",
+    "png_width": 1120,
+    "png_height": 232,
+    "transparent": true
+  },
+  {
+    "category": "buttons",
+    "name": "exit_game_plate",
+    "svg": "svg/buttons/exit_game_plate.svg",
+    "svg_viewbox": "0 0 560 116",
+    "png": "png/buttons/exit_game_plate.png",
+    "png_width": 1120,
+    "png_height": 232,
+    "transparent": true
+  },
+  {
+    "category": "buttons",
+    "name": "game_modes_plate",
+    "svg": "svg/buttons/game_modes_plate.svg",
+    "svg_viewbox": "0 0 560 116",
+    "png": "png/buttons/game_modes_plate.png",
+    "png_width": 1120,
+    "png_height": 232,
+    "transparent": true
+  },
+  {
+    "category": "buttons",
+    "name": "hud_notifications_plate",
+    "svg": "svg/buttons/hud_notifications_plate.svg",
+    "svg_viewbox": "0 0 104 104",
+    "png": "png/buttons/hud_notifications_plate.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "buttons",
+    "name": "hud_rewards_plate",
+    "svg": "svg/buttons/hud_rewards_plate.svg",
+    "svg_viewbox": "0 0 104 104",
+    "png": "png/buttons/hud_rewards_plate.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "buttons",
+    "name": "hud_settings_plate",
+    "svg": "svg/buttons/hud_settings_plate.svg",
+    "svg_viewbox": "0 0 104 104",
+    "png": "png/buttons/hud_settings_plate.png",
+    "png_width": 256,
+    "png_height": 256,
+    "transparent": true
+  },
+  {
+    "category": "buttons",
+    "name": "settings_plate",
+    "svg": "svg/buttons/settings_plate.svg",
+    "svg_viewbox": "0 0 560 116",
+    "png": "png/buttons/settings_plate.png",
+    "png_width": 1120,
+    "png_height": 232,
+    "transparent": true
+  },
+  {
+    "category": "buttons",
+    "name": "start_game_plate",
+    "svg": "svg/buttons/start_game_plate.svg",
+    "svg_viewbox": "0 0 600 158",
+    "png": "png/buttons/start_game_plate.png",
+    "png_width": 1200,
+    "png_height": 316,
+    "transparent": true
+  }
+]
